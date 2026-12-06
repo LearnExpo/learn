@@ -1,0 +1,1 @@
+ C:\\Users\\vicky\\Documents\\Codex\\2026-08-04\\master-vision-prompt-learnexpo-project-name\\build\\web\\manifest.json:  C:\\Users\\vicky\\Documents\\Codex\\2026-08-04\\master-vision-prompt-learnexpo-project-name\\web\\index.html C:\\Users\\vicky\\Documents\\Codex\\2026-08-04\\master-vision-prompt-learnexpo-project-name\\web\\manifest.json

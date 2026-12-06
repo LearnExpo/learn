@@ -1,0 +1,9 @@
+{
+  "name": "LearnExpo",
+  "short_name": "LearnExpo",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B1020",
+  "theme_color": "#0B1020",
+  "description": "Human development, for a better world."
+}

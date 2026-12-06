@@ -1,0 +1,19 @@
+name: learnexpo
+description: A cinematic Flutter web presence for the LearnExpo human development ecosystem.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
